@@ -1,7 +1,4 @@
-* <img src="assets/contact/acelest.svg" width="16" height="16" align="center" alt="" /> [acelest.dev](https://acelest.dev)
-* <img src="assets/contact/discord.svg" width="16" height="16" align="center" alt="" /> [acelestdev](https://discord.com/users/1073221792610660403)
-* <img src="assets/contact/linkedin.svg" width="16" height="16" align="center" alt="" /> [LinkedIn](https://www.linkedin.com/in/ledeveloppeuraubindjou/)
-* ✉️ [aubin@acelest.dev](mailto:aubin@acelest.dev)
+<a href="https://acelest.dev"><img src="assets/contact/acelest.svg" width="16" height="16" align="center" alt="" /> acelest.dev</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/ledeveloppeuraubindjou/"><img src="assets/contact/linkedin.svg" width="16" height="16" align="center" alt="" /> LinkedIn</a>
 
 ### Products
 
