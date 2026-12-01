@@ -1,36 +1,4 @@
-<a href="https://acelest.dev"><img src="assets/contact/acelest.svg" width="16" height="16" align="center" alt="" /> acelest.dev</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/ledeveloppeuraubindjou/"><img src="assets/contact/linkedin.svg" width="16" height="16" align="center" alt="" /> LinkedIn</a>
-
-### Products
-
-* [RepLock](https://apps.apple.com/us/app/replock-no-pushups-no-apps/id6759818976) · screen time for iPhone
-* [Boost Habit](https://apps.apple.com/us/app/boost-habit/id6754608109) · habit tracker
-* [YamoKmer](https://yamokmer.vercel.app/) · QR menu, table ordering and wallet card for restaurants
-
-### Open source
-
-* [Brand Studio](https://github.com/acelest/brand-studio) · your brand on any image or video
-* [ReelGrabber](https://github.com/acelest/ReelGrabber) · Instagram reels as audio
-
-### Tools
-
-<p>
-  <img src="assets/tools/typescript.svg" width="40" height="40" title="TypeScript" alt="TypeScript" />
-  <img src="assets/tools/nextdotjs.svg" width="40" height="40" title="Next.js" alt="Next.js" />
-  <img src="assets/tools/react.svg" width="40" height="40" title="React & React Native" alt="React & React Native" />
-  <img src="assets/tools/nodedotjs.svg" width="40" height="40" title="Node.js" alt="Node.js" />
-  <img src="assets/tools/expo.svg" width="40" height="40" title="Expo" alt="Expo" />
-  <img src="assets/tools/apple.svg" width="40" height="40" title="iOS & App Store" alt="iOS & App Store" />
-  <img src="assets/tools/supabase.svg" width="40" height="40" title="Supabase" alt="Supabase" />
-  <img src="assets/tools/cloudflare.svg" width="40" height="40" title="Cloudflare Workers" alt="Cloudflare Workers" />
-  <img src="assets/tools/tailwindcss.svg" width="40" height="40" title="Tailwind CSS" alt="Tailwind CSS" />
-  <img src="assets/tools/n8n.svg" width="40" height="40" title="n8n" alt="n8n" />
-  <img src="assets/tools/docker.svg" width="40" height="40" title="Docker" alt="Docker" />
-  <img src="assets/tools/figma.svg" width="40" height="40" title="Figma" alt="Figma" />
-  <img src="assets/tools/remotion.svg" width="40" height="40" title="Remotion (video in code)" alt="Remotion" />
-  <img src="assets/tools/claude.svg" width="40" height="40" title="Claude Code" alt="Claude Code" />
-</p>
-
-### Activity
+I make apps.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=acelest&hide_border=true&hide_total_contributions=true&background=0f0f0e&ring=c0612d&fire=c0612d&currStreakNum=f2f0e8&sideNums=f2f0e8&currStreakLabel=f2f0e8&sideLabels=9c9a92&dates=9c9a92&stroke=2a2925" />
