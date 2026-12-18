@@ -9,13 +9,11 @@
   <img src="assets/banner.jpg" alt="Aubin Djou" width="100%" />
 </p>
 
-## "Aubin Djou"
+## "Hi" 👋
 
 - Product Engineer
-- Find out more about Aubin here: **[acelest.dev](https://www.acelest.dev/projets)**
-- Coding since 2021
+- Find out more about me here: **[acelest.dev](https://www.acelest.dev/projets)**
 - At **MyBestSim**
-- [LinkedIn](https://www.linkedin.com/in/ledeveloppeuraubindjou)
 
 ### "About"
 
@@ -29,17 +27,17 @@
 
 ### "Selected Work"
 
-- [claude-code-playbook](https://github.com/acelest/claude-code-playbook): Prompts, workflows and agents for Claude Code.
-- [terminal-config](https://github.com/acelest/terminal-config): A dark, minimal terminal setup.
+- [YamoKmer](https://yamokmer.vercel.app/): Relationship platform for local restaurants. Pilot phase.
+- **keys**: Piano and kora on your computer keyboard.
+- **Faceless lab**: A faceless video editor driven by Claude Code.
 - [brand-studio](https://github.com/acelest/brand-studio): Applying brand identities to images. · [live](https://brand-studio-mbs.vercel.app/)
 - [ReelGrabber](https://github.com/acelest/ReelGrabber): Your favorite creators. No scroll. Just audio. · [live](https://reel-grabber.vercel.app/)
-- [online-bank_system](https://github.com/acelest/online-bank_system): His first Spring Boot project.
-- [YamoKmer](https://yamokmer.vercel.app/): Customer relationship management for restaurants and local businesses.
-- [Yenga](https://yenga.tech/)
+- [claude-code-playbook](https://github.com/acelest/claude-code-playbook): Prompts, workflows and agents for Claude Code.
+- [terminal-config](https://github.com/acelest/terminal-config): A dark, minimal terminal setup.
 
 ### "Side A / Side B"
 
-- **Coding**: Mobile applications and digital products, since 2021.
+- **Coding**: Web applications, mobile apps and websites, since 2021.
 - **Digging**: [Apple Music profile](https://music.apple.com/profile/acelestdev)
 - [ACELEST Radio 1](https://music.apple.com/in/playlist/acelest-radio-1/pl.u-kv9lB3jFJ5or2BJ)
 - [Alpha Wann](https://music.apple.com/in/playlist/alpha-wann/pl.u-WabZbpGHeGMaPBe) by [Alpha Wann](https://alphawann.com/)
