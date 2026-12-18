@@ -15,8 +15,8 @@
 
 ## "Aubin Djou"
 
-- Product Builder
-- Based in [ville, pays]
+- Product Engineer
+- Based in Mumbai, India
 - Coding since 2021
 - At **MyBestSim**
 - [acelest.dev](https://www.acelest.dev/)
@@ -25,7 +25,7 @@
 
 <!-- 2 à 3 phrases maximum. Ton calme, un peu énigmatique : dire le moins possible. -->
 
-- Aubin is a product builder who [ce qu'il construit, en une demi-phrase].
+- Aubin is a product engineer, full stack, mostly in mobile and AI, who [ce qu'il construit, en une demi-phrase].
 - [Une phrase sur sa façon de travailler ou ce qui le distingue.]
 - [Une phrase sur ce qui l'inspire : design, musique, cinéma.]
 
