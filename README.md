@@ -13,7 +13,6 @@
 
 - Product Engineer
 - Find out more about me here: **[acelest.dev](https://www.acelest.dev/projets)**
-- At **MyBestSim**
 
 ### "About"
 
