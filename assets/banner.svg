@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="acelest">
+  <!-- Palette « Blonde » : fond gris-blanc de la pochette, cheveux vert décoloré, noir d'encre. -->
+  <rect width="1200" height="420" fill="#ebebe8"/>
+  <g font-family="'Helvetica Neue', Helvetica, Arial, 'Liberation Sans', sans-serif" fill="#121211">
+    <!-- le minimum : un nom, rien d'autre (Virgil : guillemets, minuscules façon « blond ») -->
+    <text x="600" y="246" font-size="150" font-weight="700" letter-spacing="-5" text-anchor="middle">"acelest"</text>
+    <!-- trait vert, la seule couleur -->
+    <rect x="560" y="290" width="80" height="10" fill="#7fb069"/>
+  </g>
+</svg>
