@@ -1,10 +1,10 @@
 <!--
   TEMPLATE — GitHub Profile README d'acelest
   Direction artistique : Virgil Abloh (guillemets, retenue : en dire le moins possible)
-                       × Frank Ocean (palette Blonde : gris-blanc, vert décoloré, noir d'encre).
+                       × Frank Ocean (retenue, voix d'artiste). Palette du bandeau : fond #B3E0F6 et lettres #1B4891, comme virgilabloh.com.
   Voix : TROISIÈME PERSONNE, comme la bio d'un artiste sur Apple Music. Jamais « je ».
-  Le même texte pourra être repris tel quel dans le portfolio.
-  Structure en puces, comme LN Dev. Aucun tableau.
+  Structure en puces, comme LN Dev. Aucun tableau. Peu de sections : le reste se voit déjà
+  (stats, contributions) ou se lit dans les projets.
   Règle : tout ce qui est entre [crochets] est à écrire par toi. Rien n'est inventé.
   Les commentaires HTML comme celui-ci ne s'affichent pas sur GitHub.
 -->
@@ -15,13 +15,11 @@
 
 ## "Aubin Djou"
 
-<!-- Fiche façon Apple Music (Born / From / Genre). Garde seulement ce que tu veux montrer. -->
-
-- Craft: Product Builder
-- From: [ville, pays]
-- Since: 2021
-- Currently at **MyBestSim**
-- Elsewhere: [acelest.dev](https://www.acelest.dev/)
+- Product Builder
+- Based in [ville, pays]
+- Coding since 2021
+- At **MyBestSim**
+- [acelest.dev](https://www.acelest.dev/)
 
 ### "About"
 
@@ -31,59 +29,20 @@
 - [Une phrase sur sa façon de travailler ou ce qui le distingue.]
 - [Une phrase sur ce qui l'inspire : design, musique, cinéma.]
 
-### "Now"
-
-- Building: [ce sur quoi il travaille en ce moment]
-- Learning: [ce qu'il apprend]
-- Listening to: [dernier morceau ou album en boucle]
-- Watching: [dernier film ou documentaire]
-
 <!--
-  PROJETS : tous les liens ci-dessous sont de vrais dépôts publics.
-  Garde les 3 à 5 les plus assumés. Phrases à la troisième personne ou nominales.
+  Une seule liste. Repo public : lien vers le repo. Pas de repo : lien vers le site, c'est tout.
 -->
 
 ### "Selected Work"
 
 - [claude-code-playbook](https://github.com/acelest/claude-code-playbook): [une phrase : prompts, workflows et agents Claude Code]
 - [terminal-config](https://github.com/acelest/terminal-config): [une phrase : un terminal sombre et minimal, identique partout]
-- [brand-studio](https://github.com/acelest/brand-studio): [une phrase : appliquer une identité de marque à une image] · [live](https://brand-studio-mbs.vercel.app)
-- [ReelGrabber](https://github.com/acelest/ReelGrabber): [une phrase : les créateurs suivis, sans scroll, juste l'audio] · [live](https://reel-grabber.vercel.app)
+- [brand-studio](https://github.com/acelest/brand-studio): [une phrase : appliquer une identité de marque à une image] · [live](https://brand-studio-mbs.vercel.app/)
+- [ReelGrabber](https://github.com/acelest/ReelGrabber): [une phrase : les créateurs suivis, sans scroll, juste l'audio] · [live](https://reel-grabber.vercel.app/)
 - [online-bank_system](https://github.com/acelest/online-bank_system): [une phrase : premier projet Spring Boot, banque en ligne]
-
-<!--
-  OPTIONNEL — produits en ligne dont le code est privé (lien vers le site seulement).
-  À toi de décider lesquels montrer. Description de YamoKmer reprise de son repo.
--->
-
-### "Shipped" ( private code )
-
-- [YamoKmer](https://yamokmer.vercel.app): SaaS de relation client pour restaurants et commerces locaux, fidélité multi-tenant et suivi des visites
+- [YamoKmer](https://yamokmer.vercel.app/): [une phrase : relation client pour restaurants et commerces locaux]
 - [BoostHabit](https://boosthabit.app/): [une phrase]
-- [Yenga](https://yenga.tech): [une phrase]
-
-<!--
-  Dates sûres : 2021 (donnée par toi), compte GitHub créé en octobre 2022.
-  Chiffres = contributions GitHub par année, privées comprises (lues sur ton compte le 18 déc. 2026).
--->
-
-### "Timeline"
-
-- **Before 2021**: TI studies from middle school through senior year
-- **2021**: Starts coding for real, [premier projet / premier langage]
-- **2022**: GitHub account opens in October
-- **2023**: [un fait] · 221 contributions
-- **2024**: [un fait] · 842 contributions
-- **2025**: [un fait] · 2,229 contributions
-- **2026**: [un fait] · 10,514 contributions
-
-<!-- Uniquement ce que tes repos utilisent réellement. -->
-
-### "Materials"
-
-- Languages: TypeScript, JavaScript, Python, Java, Shell, HTML / CSS
-- Frameworks: Next.js, Tailwind CSS, shadcn/ui, Spring Boot, Django
-- Tools: Claude Code, Ghostty, Zed, [autres]
+- [Yenga](https://yenga.tech/): [une phrase]
 
 <!-- Une passion = une puce. Virgil Abloh et Frank Ocean sont les deux seules références déjà données. -->
 
@@ -95,7 +54,7 @@
 - **Cinema**: [3 films], [un réalisateur]
 - **Documentaries**: [3 documentaires], [un sujet obsédant]
 
-<!-- Blocs déjà présents dans ton README actuel : gardés tels quels. -->
+<!-- Blocs déjà présents dans ton README : streak et contributions, gardés tels quels. -->
 
 ### "Archive"
 
@@ -111,7 +70,6 @@
 - [X](https://x.com/[handle])
 - [LinkedIn](https://linkedin.com/in/[handle])
 - [Instagram](https://instagram.com/[handle])
-- [Autre : YouTube, Letterboxd, Apple Music…]
 
 <p align="center">
   <sub>"[PHRASE DE FIN]" &nbsp;·&nbsp; © 2021 — 2026</sub>
