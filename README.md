@@ -1,60 +1,47 @@
 <!--
-  TEMPLATE — GitHub Profile README d'acelest
-  Direction artistique : Virgil Abloh (guillemets, retenue : en dire le moins possible)
-                       × Frank Ocean (retenue, voix d'artiste). Palette du bandeau : fond #B3E0F6 et lettres #1B4891, comme virgilabloh.com.
-  Voix : TROISIÈME PERSONNE, comme la bio d'un artiste sur Apple Music. Jamais « je ».
-  Structure en puces, comme LN Dev. Aucun tableau. Peu de sections : le reste se voit déjà
-  (stats, contributions) ou se lit dans les projets.
-  Règle : tout ce qui est entre [crochets] est à écrire par toi. Rien n'est inventé.
-  Les commentaires HTML comme celui-ci ne s'affichent pas sur GitHub.
+  GitHub Profile README d'acelest
+  Voix : TROISIÈME PERSONNE, comme une bio d'artiste. Jamais « je ».
+  Structure en puces, comme LN Dev. Aucun tableau. Peu de sections, peu de détails.
+  Aucun artiste cité en clair (seuls les titres de playlists apparaissent).
 -->
 
 <p align="center">
-  <img src="assets/banner.svg" alt="acelest" width="100%" />
+  <img src="assets/banner.jpg" alt="Aubin Djou" width="100%" />
 </p>
 
 ## "Aubin Djou"
 
 - Product Engineer
-- Based in Mumbai, India
 - Coding since 2021
 - At **MyBestSim**
-- [acelest.dev](https://www.acelest.dev/)
+- [LinkedIn](https://www.linkedin.com/in/ledeveloppeuraubindjou)
 
 ### "About"
 
-<!-- 2 à 3 phrases maximum. Ton calme, un peu énigmatique : dire le moins possible. -->
-
-- Aubin is a product engineer, full stack, mostly in mobile and AI, who [ce qu'il construit, en une demi-phrase].
-- [Une phrase sur sa façon de travailler ou ce qui le distingue.]
-- [Une phrase sur ce qui l'inspire : design, musique, cinéma.]
-
-<!--
-  Une seule liste. Repo public : lien vers le repo. Pas de repo : lien vers le site, c'est tout.
--->
+- Aubin is a full stack product engineer who builds mobile apps, digital products and AI-powered tools.
+- His work is influenced by design, music and cinema.
 
 ### "Selected Work"
 
-- [claude-code-playbook](https://github.com/acelest/claude-code-playbook): [une phrase : prompts, workflows et agents Claude Code]
-- [terminal-config](https://github.com/acelest/terminal-config): [une phrase : un terminal sombre et minimal, identique partout]
-- [brand-studio](https://github.com/acelest/brand-studio): [une phrase : appliquer une identité de marque à une image] · [live](https://brand-studio-mbs.vercel.app/)
-- [ReelGrabber](https://github.com/acelest/ReelGrabber): [une phrase : les créateurs suivis, sans scroll, juste l'audio] · [live](https://reel-grabber.vercel.app/)
-- [online-bank_system](https://github.com/acelest/online-bank_system): [une phrase : premier projet Spring Boot, banque en ligne]
-- [YamoKmer](https://yamokmer.vercel.app/): [une phrase : relation client pour restaurants et commerces locaux]
-- [BoostHabit](https://boosthabit.app/): [une phrase]
-- [Yenga](https://yenga.tech/): [une phrase]
-
-<!-- Une passion = une puce. Virgil Abloh et Frank Ocean sont les deux seules références déjà données. -->
+- [claude-code-playbook](https://github.com/acelest/claude-code-playbook): Prompts, workflows and agents for Claude Code.
+- [terminal-config](https://github.com/acelest/terminal-config): A dark, minimal terminal setup.
+- [brand-studio](https://github.com/acelest/brand-studio): Applying brand identities to images. · [live](https://brand-studio-mbs.vercel.app/)
+- [ReelGrabber](https://github.com/acelest/ReelGrabber): Your favorite creators. No scroll. Just audio. · [live](https://reel-grabber.vercel.app/)
+- [online-bank_system](https://github.com/acelest/online-bank_system): His first Spring Boot project.
+- [YamoKmer](https://yamokmer.vercel.app/): Customer relationship management for restaurants and local businesses.
+- [BoostHabit](https://boosthabit.app/)
+- [Yenga](https://yenga.tech/)
 
 ### "Side A / Side B"
 
-- **Coding**: [une ligne]
-- **Music**: Frank Ocean, [3 autres artistes], [album de chevet]
-- **Design**: Virgil Abloh, [2 autres références]
-- **Cinema**: [3 films], [un réalisateur]
-- **Documentaries**: [3 documentaires], [un sujet obsédant]
-
-<!-- Blocs déjà présents dans ton README : streak et contributions, gardés tels quels. -->
+- **Coding**: Mobile applications and digital products, since 2021.
+- **Digging**: Music and playlists. [Apple Music](https://music.apple.com/profile/acelestdev)
+  - [ACELEST : RADIO "1"](https://music.apple.com/in/playlist/acelest-radio-1/pl.u-kv9lB3jFJ5or2BJ)
+  - [Alpha Wann](https://music.apple.com/in/playlist/alpha-wann/pl.u-WabZbpGHeGMaPBe)
+  - ["2"](https://music.apple.com/in/playlist/2/pl.c3e960ba0fdd42af868f07c294b47dc5)
+  - [214 Mulberry Vol. 1](https://music.apple.com/in/playlist/214-mulberry-vol-1/pl.01876862802c4a0ab332a6213a153e72)
+  - [blonded 10](https://music.apple.com/in/playlist/blonded-10/pl.e873fb6e324c4ed8b9a023982cb700bf)
+- **Design**, **Cinema** and **Documentaries**
 
 ### "Archive"
 
@@ -65,12 +52,6 @@
 
 <img alt="Contributions this year" src="https://raw.githubusercontent.com/acelest/acelest/output/contributions.svg" width="100%" />
 
-### "Elsewhere"
-
-- [X](https://x.com/[handle])
-- [LinkedIn](https://linkedin.com/in/[handle])
-- [Instagram](https://instagram.com/[handle])
-
 <p align="center">
-  <sub>"[PHRASE DE FIN]" &nbsp;·&nbsp; © 2021 — 2026</sub>
+  <sub>© 2021 — 2026</sub>
 </p>
