@@ -1,4 +1,4 @@
-\
+ \
 <p align="center">
   <img src="assets/banner.jpg" alt="Aubin Djou" width="100%" />
 </p>
@@ -6,14 +6,14 @@
 ## "Hi" 👋
 
 - My name is Aubin Djou.
-- I'm a Product Engineer building mobile apps, web applications, SaaS products and AI-powered tools.
+- Product Engineer building mobile apps, web applications, SaaS products and AI-powered tools.
 - [acelest.dev](https://www.acelest.dev)
 
 ### "About"
 
-- Building things since 2021.
-- Interested in product engineering, design and distribution.
-- Influenced by music, cinema and the internet.
+- Computer Science · Series TI.
+- Building real stuff since 2021.
+- Into design, music and cinema.
 
 ### "Apps"
 
@@ -32,7 +32,6 @@
 
 ### "Side A / Side B"
 
-- **Coding**: Web, mobile, SaaS and everything in between.
 - **Digging**: [Apple Music profile](https://music.apple.com/profile/acelestdev)
 - [ACELEST Radio 1](https://music.apple.com/in/playlist/acelest-radio-1/pl.u-kv9lB3jFJ5or2BJ)
 - [Alpha Wann](https://music.apple.com/in/playlist/alpha-wann/pl.u-WabZbpGHeGMaPBe) by [Alpha Wann](https://alphawann.com/)
@@ -52,5 +51,5 @@
 <img alt="Contributions this year" src="https://raw.githubusercontent.com/acelest/acelest/output/contributions.svg" width="100%" />
 
 <p align="center">
-  <sub>© 2021 — 2027</sub>
+  <sub>© 2021 — 2026</sub>
 </p>
