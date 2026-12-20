@@ -1,23 +1,19 @@
-<!--
-  GitHub Profile README d'acelest
-  Voix : TROISIÈME PERSONNE, comme une bio d'artiste. Jamais « je ».
-  Structure en puces, comme LN Dev. Aucun tableau. Peu de sections, peu de détails.
-  Aucun artiste cité en clair (seuls les titres de playlists apparaissent).
--->
-
+\
 <p align="center">
   <img src="assets/banner.jpg" alt="Aubin Djou" width="100%" />
 </p>
 
 ## "Hi" 👋
 
-- Product Engineer
-- Find out more about me here: **[acelest.dev](https://www.acelest.dev/projets)**
+- My name is Aubin Djou.
+- I'm a Product Engineer building mobile apps, web applications, SaaS products and AI-powered tools.
+- [acelest.dev](https://www.acelest.dev)
 
 ### "About"
 
-- Aubin is a full stack product engineer who builds mobile apps, digital products and AI-powered tools.
-- His work is influenced by design, music and cinema.
+- Building things since 2021.
+- Interested in product engineering, design and distribution.
+- Influenced by music, cinema and the internet.
 
 ### "Apps"
 
@@ -36,13 +32,13 @@
 
 ### "Side A / Side B"
 
-- **Coding**: Web applications, mobile apps and websites, since 2021.
+- **Coding**: Web, mobile, SaaS and everything in between.
 - **Digging**: [Apple Music profile](https://music.apple.com/profile/acelestdev)
 - [ACELEST Radio 1](https://music.apple.com/in/playlist/acelest-radio-1/pl.u-kv9lB3jFJ5or2BJ)
 - [Alpha Wann](https://music.apple.com/in/playlist/alpha-wann/pl.u-WabZbpGHeGMaPBe) by [Alpha Wann](https://alphawann.com/)
 - [Televised Radio](https://music.apple.com/in/playlist/2/pl.c3e960ba0fdd42af868f07c294b47dc5) by [Virgil Abloh](https://www.virgilabloh.com/)
 - [214 Mulberry Vol. 1](https://music.apple.com/in/playlist/214-mulberry-vol-1/pl.01876862802c4a0ab332a6213a153e72) by [Aimé Leon Dore](https://www.aimeleondore.com/)
-- [Blonded Radio 10](https://music.apple.com/in/playlist/blonded-10/pl.e873fb6e324c4ed8b9a023982cb700bf) by [Frank Ocean](https://blonded.co/)
+- [Blonded Radio 10](https://music.apple.com/in/playlist/blonded-10/pl.e873fb6e324c4ed8b9a023982cb700bf)
 - [Don Dada](https://dondada.fr/)
 - **Design**, **Cinema** and **Documentaries**
 
@@ -56,5 +52,5 @@
 <img alt="Contributions this year" src="https://raw.githubusercontent.com/acelest/acelest/output/contributions.svg" width="100%" />
 
 <p align="center">
-  <sub>© 2021 — 2026</sub>
+  <sub>© 2021 — 2027</sub>
 </p>
