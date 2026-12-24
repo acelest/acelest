@@ -1,4 +1,4 @@
- \
+ 
 <p align="center">
   <img src="assets/banner.jpg" alt="Aubin Djou" width="100%" />
 </p>
